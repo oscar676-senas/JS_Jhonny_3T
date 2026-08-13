@@ -4,12 +4,20 @@
   "description": "introduccion a express con la ficha 3407184 del tecnologo ADSO",
   "keywords": [],
   "license": "ISC",
+<<<<<<< HEAD
   "author": "jhonny guerrero",
   "type": "module",
   "main": "index.js",
   "scripts": {
     "dev": "node --watch app.js",
     "produccion": "node app.js",
+=======
+  "author": "oscar navarro",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --watch app.js",
+    "start": "node app.js",
+>>>>>>> 64755f9
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
